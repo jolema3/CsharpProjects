@@ -1,0 +1,14 @@
+C:\Users\mcmillq\projects\CsharpProjects\TestProject\bin\Debug\net10.0\TestProject.exe
+C:\Users\mcmillq\projects\CsharpProjects\TestProject\bin\Debug\net10.0\TestProject.deps.json
+C:\Users\mcmillq\projects\CsharpProjects\TestProject\bin\Debug\net10.0\TestProject.runtimeconfig.json
+C:\Users\mcmillq\projects\CsharpProjects\TestProject\bin\Debug\net10.0\TestProject.dll
+C:\Users\mcmillq\projects\CsharpProjects\TestProject\bin\Debug\net10.0\TestProject.pdb
+C:\Users\mcmillq\projects\CsharpProjects\TestProject\obj\Debug\net10.0\TestProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mcmillq\projects\CsharpProjects\TestProject\obj\Debug\net10.0\TestProject.AssemblyInfoInputs.cache
+C:\Users\mcmillq\projects\CsharpProjects\TestProject\obj\Debug\net10.0\TestProject.AssemblyInfo.cs
+C:\Users\mcmillq\projects\CsharpProjects\TestProject\obj\Debug\net10.0\TestProject.csproj.CoreCompileInputs.cache
+C:\Users\mcmillq\projects\CsharpProjects\TestProject\obj\Debug\net10.0\TestProject.dll
+C:\Users\mcmillq\projects\CsharpProjects\TestProject\obj\Debug\net10.0\refint\TestProject.dll
+C:\Users\mcmillq\projects\CsharpProjects\TestProject\obj\Debug\net10.0\TestProject.pdb
+C:\Users\mcmillq\projects\CsharpProjects\TestProject\obj\Debug\net10.0\TestProject.genruntimeconfig.cache
+C:\Users\mcmillq\projects\CsharpProjects\TestProject\obj\Debug\net10.0\ref\TestProject.dll
